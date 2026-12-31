@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CircleUp — Social Media Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="feed">
+  <div id="site-header"></div>
+
+  <main class="container layout-3">
+    <aside class="side-left">
+      <section id="side-profile" class="card side-card"></section>
+    </aside>
+
+    <section class="feed-col">
+      <div id="composer" class="card composer"></div>
+      <div id="feed" class="feed" aria-live="polite"></div>
+    </section>
+
+    <aside class="side-right">
+      <section class="card side-card">
+        <h3>Who to follow</h3>
+        <div id="suggestions"></div>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="footer">CircleUp · CodeAlpha Full Stack Internship — Task 2</footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login or Sign up — TaskFlow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="login">
+  <div id="site-header"></div>
+
+  <main class="container narrow">
+    <section class="auth-card card">
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab" id="tab-login" data-mode="login">Login</button>
+        <button type="button" class="auth-tab" id="tab-register" data-mode="register">Create account</button>
+      </div>
+
+      <form id="login-form" class="auth-form">
+        <h2>Welcome back 👋</h2>
+        <p class="muted">Log in to open your project boards.</p>
+        <label>Email address
+          <input type="email" id="login-email" placeholder="you@example.com" required autocomplete="email" />
+        </label>
+        <label>Password
+          <input type="password" id="login-password" placeholder="Your password" required autocomplete="current-password" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+        <p class="muted small demo-hint">Demo account: <strong>demo@taskflow.app</strong> / <strong>demo1234</strong></p>
+      </form>
+
+      <form id="register-form" class="auth-form hidden">
+        <h2>Create your account</h2>
+        <p class="muted">Start managing projects in less than a minute.</p>
+        <label>Full name
+          <input type="text" id="register-name" placeholder="e.g. Abhishek Nair" required autocomplete="name" />
+        </label>
+        <label>Email address
+          <input type="email" id="register-email" placeholder="you@example.com" required autocomplete="email" />
+        </label>
+        <label>Password
+          <input type="password" id="register-password" placeholder="At least 6 characters" required minlength="6" autocomplete="new-password" />
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Create account</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">TaskFlow · CodeAlpha Full Stack Internship — Task 3</footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

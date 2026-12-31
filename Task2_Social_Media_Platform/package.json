@@ -1,0 +1,16 @@
+{
+  "name": "codealpha-task2-social-media-platform",
+  "version": "1.0.0",
+  "description": "CircleUp - a mini social media platform (CodeAlpha Full Stack Internship Task 2)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

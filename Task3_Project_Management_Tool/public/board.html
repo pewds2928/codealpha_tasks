@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project board — TaskFlow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="board">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <div id="board-root">
+      <div class="loading">Loading project…</div>
+    </div>
+  </main>
+
+  <!-- Task details modal -->
+  <div class="modal-backdrop hidden" id="task-modal">
+    <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="task-modal-title">
+      <div class="modal-head">
+        <h2 id="task-modal-title">Task</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <div id="task-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Add task modal -->
+  <div class="modal-backdrop hidden" id="new-task-modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="new-task-modal-title">
+      <div class="modal-head">
+        <h2 id="new-task-modal-title">Add a task</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <form id="new-task-form" class="form-grid">
+        <label>Task title
+          <input type="text" id="nt-title" maxlength="120" placeholder="e.g. Design the checkout page" required />
+        </label>
+        <label>Description
+          <textarea id="nt-desc" rows="3" maxlength="1000" placeholder="Add context, links or acceptance criteria…"></textarea>
+        </label>
+        <div class="form-row">
+          <label>Status
+            <select id="nt-status">
+              <option value="todo">To do</option>
+              <option value="doing">In progress</option>
+              <option value="done">Done</option>
+            </select>
+          </label>
+          <label>Priority
+            <select id="nt-priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Assignee
+            <select id="nt-assignee"></select>
+          </label>
+          <label>Due date
+            <input type="date" id="nt-due" />
+          </label>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
+          <button type="submit" class="btn btn-primary">Add task</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add member modal -->
+  <div class="modal-backdrop hidden" id="member-modal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="member-modal-title">
+      <div class="modal-head">
+        <h2 id="member-modal-title">Add a team member</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      </div>
+      <form id="member-form" class="form-grid">
+        <label>Email address
+          <input type="email" id="member-email" placeholder="teammate@example.com" required />
+          <span class="hint">They must already have a TaskFlow account. Demo teammates: priya@taskflow.app, rahul@taskflow.app, sneha@taskflow.app</span>
+        </label>
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost" data-close-modal>Cancel</button>
+          <button type="submit" class="btn btn-primary">Add member</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">TaskFlow · CodeAlpha Full Stack Internship — Task 3</footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

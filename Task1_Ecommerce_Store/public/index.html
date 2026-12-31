@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSphere — Simple E-commerce Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <span class="hero-pill">CodeAlpha Internship · Task 1</span>
+        <h1>Everyday tech, <br />delivered to your door.</h1>
+        <p>Shop headphones, wearables, desk accessories and more — with a full cart, secure login and real order processing.</p>
+        <a href="#products" class="btn btn-light">Start shopping</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span>🎧</span><span>⌚</span><span>⌨️</span><span>🎒</span>
+      </div>
+    </section>
+
+    <section id="products" class="section-head">
+      <div>
+        <h2>Popular products</h2>
+        <p class="muted">Search, filter and add your favourites to the cart.</p>
+      </div>
+      <div class="toolbar">
+        <input id="search" class="search-input" type="search" placeholder="Search products…" aria-label="Search products" />
+        <select id="sort" class="select" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+    </section>
+
+    <div id="category-chips" class="chips"></div>
+    <div id="product-grid" class="product-grid"></div>
+    <div id="empty-state" class="empty hidden">
+      <div class="empty-emoji">🔍</div>
+      <h3>No products found</h3>
+      <p class="muted">Try a different search or clear the filters.</p>
+    </div>
+  </main>
+
+  <footer class="footer">ShopSphere · CodeAlpha Full Stack Internship — Task 1</footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
